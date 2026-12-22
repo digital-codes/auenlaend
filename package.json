@@ -31,5 +31,11 @@
     "vite-plugin-sitemap": "^0.8.2",
     "vitest": "^4.1.8",
     "vue-tsc": "^3.1.4"
+  },
+  "overrides": {
+    "nanoid": "6.0.2"
+  },
+  "engines": {
+    "node": "^22 || ^24 || >=26"
   }
 }
